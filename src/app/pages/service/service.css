@@ -1,0 +1,22 @@
+.card {
+
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);     
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+contact-info .info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+card-group .card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  align-items: center;
+}

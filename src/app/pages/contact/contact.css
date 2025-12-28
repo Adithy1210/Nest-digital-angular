@@ -1,0 +1,11 @@
+contact-info .info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+card-group .card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  align-items: center;
+}

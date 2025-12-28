@@ -1,0 +1,97 @@
+:root {
+    --primary-blue: #004d99; 
+    --contact-button-bg: #32446f; 
+    --link-color: #333;
+    --text-white: #ffffff;
+}
+
+
+.custom-navbar {
+    background-color: var(--text-white);
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); 
+    border-bottom: 3px solid #f0f0f0; /* Subtle line at the bottom */
+}
+
+.custom-container {
+    max-width: 1400px;
+}
+
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    color: var(--primary-blue);
+    font-weight: 700;
+}
+
+.brand-logo {
+    height: 40px; 
+    margin-right: 5px;
+}
+
+.brand-text {
+    font-size: 0.7rem; 
+    text-transform: uppercase;
+    color: #888;
+    line-height: 1.2;
+    padding-top: 5px; 
+}
+
+.navbar-nav .nav-link {
+    color: var(--link-color);
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-right: 20px;
+    text-transform: uppercase; 
+    padding-top: 15px; 
+    padding-bottom: 15px; 
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-blue);
+}
+
+.contact-button {
+    background-color: var(--contact-button-bg);
+    border: none;
+    color: white;
+    background-color: #243354;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px; 
+    margin-left: 20px; 
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #243354; 
+}
+.search-icon-link {
+    color: var(--link-color);
+    margin-left: 10px;
+    font-size: 1.1rem;
+    padding: 15px 5px;
+}
+.stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f1f6ff; /* light blue */
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.stat h1 {
+  font-size: 64px;
+  color: #243b7b; /* dark blue */
+  margin: 0;
+}
+
+.stat p {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #1a73ff;
+  margin-top: 10px;
+}

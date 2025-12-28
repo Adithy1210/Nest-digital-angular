@@ -1,0 +1,21 @@
+.stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f1f6ff; /* light blue */
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.stat h1 {
+  font-size: 64px;
+  color: #243b7b; /* dark blue */
+  margin: 0;
+}
+
+.stat p {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #1a73ff;
+  margin-top: 10px;
+}
